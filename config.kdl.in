@@ -1,0 +1,5 @@
+startup_tips false
+
+load_plugins {
+    "file:__WASM_PATH__"
+}
