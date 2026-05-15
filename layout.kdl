@@ -1,0 +1,5 @@
+layout {
+    pane command="bash" {
+        args "-c" "echo 'Waiting for plugin to start...'; sleep 3; echo ''; echo '=== Duplicate Instance Detection ==='; echo ''; cat /tmp/zellij-duplicate-check.txt 2>/dev/null || echo 'Run: make check'; echo ''; echo 'Or run: make check'"
+    }
+}

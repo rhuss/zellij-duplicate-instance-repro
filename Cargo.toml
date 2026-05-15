@@ -1,0 +1,18 @@
+[package]
+name = "duplicate-detector"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "duplicate_detector"
+path = "src/main.rs"
+
+[dependencies]
+zellij-tile = "0.44"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = "z"
+strip = true
+panic = "abort"
