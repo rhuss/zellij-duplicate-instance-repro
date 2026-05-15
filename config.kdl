@@ -1,3 +1,5 @@
+startup_tips false
+
 load_plugins {
-    "file:target/wasm32-wasip1/release/duplicate_detector.wasm"
+    "file:/Users/rhuss/Development/ai/zellij-duplicate-instance-repro/target/wasm32-wasip1/release/duplicate_detector.wasm"
 }

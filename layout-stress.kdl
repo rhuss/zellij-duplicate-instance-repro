@@ -1,0 +1,5 @@
+layout {
+    pane command="bash" close_on_exit=true {
+        args "-c" "sleep 2"
+    }
+}
